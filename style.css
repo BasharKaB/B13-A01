@@ -65,7 +65,8 @@ nav .hero-container {
   color: #30b868;
   border-radius: 1000px;
   cursor: pointer;
-  /* border-width: 0; */
+  gap: 1.5px;
+  border-width: 0;
 }
 body section .hero-section .section-contain {
   font-size: 72px;
